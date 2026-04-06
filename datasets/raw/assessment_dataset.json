@@ -1,0 +1,1402 @@
+[
+  {
+    "id": 1,
+    "type": "PHQ-9",
+    "total_score": 11,
+    "severity": "mild",
+    "depression_score": 11,
+    "anxiety_score": 10,
+    "stress_score": 24,
+    "risk_level": "moderate",
+    "recommendations": [
+      "Self-care strategies suggested"
+    ],
+    "timestamp": "2026-02-20T15:05:33.172740"
+  },
+  {
+    "id": 2,
+    "type": "PHQ-9",
+    "total_score": 6,
+    "severity": "mild",
+    "depression_score": 6,
+    "anxiety_score": 11,
+    "stress_score": 32,
+    "risk_level": "moderate",
+    "recommendations": [
+      "Self-care strategies suggested"
+    ],
+    "timestamp": "2026-02-28T15:05:33.172755"
+  },
+  {
+    "id": 3,
+    "type": "PHQ-9",
+    "total_score": 6,
+    "severity": "mild",
+    "depression_score": 6,
+    "anxiety_score": 7,
+    "stress_score": 21,
+    "risk_level": "moderate",
+    "recommendations": [
+      "Self-care strategies suggested"
+    ],
+    "timestamp": "2025-11-24T15:05:33.172760"
+  },
+  {
+    "id": 4,
+    "type": "PHQ-9",
+    "total_score": 26,
+    "severity": "severe",
+    "depression_score": 26,
+    "anxiety_score": 18,
+    "stress_score": 36,
+    "risk_level": "high",
+    "recommendations": [
+      "Professional consultation recommended"
+    ],
+    "timestamp": "2025-12-13T15:05:33.172765"
+  },
+  {
+    "id": 5,
+    "type": "PHQ-9",
+    "total_score": 23,
+    "severity": "moderately_severe",
+    "depression_score": 23,
+    "anxiety_score": 1,
+    "stress_score": 29,
+    "risk_level": "high",
+    "recommendations": [
+      "Professional consultation recommended"
+    ],
+    "timestamp": "2025-12-25T15:05:33.172770"
+  },
+  {
+    "id": 6,
+    "type": "PHQ-9",
+    "total_score": 19,
+    "severity": "moderately_severe",
+    "depression_score": 19,
+    "anxiety_score": 13,
+    "stress_score": 31,
+    "risk_level": "high",
+    "recommendations": [
+      "Professional consultation recommended"
+    ],
+    "timestamp": "2025-11-11T15:05:33.172775"
+  },
+  {
+    "id": 7,
+    "type": "PHQ-9",
+    "total_score": 9,
+    "severity": "mild",
+    "depression_score": 9,
+    "anxiety_score": 11,
+    "stress_score": 11,
+    "risk_level": "moderate",
+    "recommendations": [
+      "Self-care strategies suggested"
+    ],
+    "timestamp": "2026-02-02T15:05:33.172779"
+  },
+  {
+    "id": 8,
+    "type": "PHQ-9",
+    "total_score": 7,
+    "severity": "mild",
+    "depression_score": 7,
+    "anxiety_score": 4,
+    "stress_score": 16,
+    "risk_level": "moderate",
+    "recommendations": [
+      "Self-care strategies suggested"
+    ],
+    "timestamp": "2025-11-23T15:05:33.172783"
+  },
+  {
+    "id": 9,
+    "type": "PHQ-9",
+    "total_score": 6,
+    "severity": "mild",
+    "depression_score": 6,
+    "anxiety_score": 9,
+    "stress_score": 38,
+    "risk_level": "moderate",
+    "recommendations": [
+      "Self-care strategies suggested"
+    ],
+    "timestamp": "2025-10-18T15:05:33.172793"
+  },
+  {
+    "id": 10,
+    "type": "PHQ-9",
+    "total_score": 18,
+    "severity": "moderately_severe",
+    "depression_score": 18,
+    "anxiety_score": 20,
+    "stress_score": 19,
+    "risk_level": "high",
+    "recommendations": [
+      "Professional consultation recommended"
+    ],
+    "timestamp": "2025-10-03T15:05:33.172798"
+  },
+  {
+    "id": 11,
+    "type": "PHQ-9",
+    "total_score": 16,
+    "severity": "moderate",
+    "depression_score": 16,
+    "anxiety_score": 3,
+    "stress_score": 11,
+    "risk_level": "high",
+    "recommendations": [
+      "Professional consultation recommended"
+    ],
+    "timestamp": "2025-11-11T15:05:33.172802"
+  },
+  {
+    "id": 12,
+    "type": "PHQ-9",
+    "total_score": 19,
+    "severity": "moderately_severe",
+    "depression_score": 19,
+    "anxiety_score": 8,
+    "stress_score": 40,
+    "risk_level": "high",
+    "recommendations": [
+      "Professional consultation recommended"
+    ],
+    "timestamp": "2026-02-22T15:05:33.172806"
+  },
+  {
+    "id": 13,
+    "type": "PHQ-9",
+    "total_score": 11,
+    "severity": "mild",
+    "depression_score": 11,
+    "anxiety_score": 8,
+    "stress_score": 36,
+    "risk_level": "moderate",
+    "recommendations": [
+      "Self-care strategies suggested"
+    ],
+    "timestamp": "2025-11-27T15:05:33.172810"
+  },
+  {
+    "id": 14,
+    "type": "PHQ-9",
+    "total_score": 27,
+    "severity": "severe",
+    "depression_score": 27,
+    "anxiety_score": 16,
+    "stress_score": 18,
+    "risk_level": "high",
+    "recommendations": [
+      "Professional consultation recommended"
+    ],
+    "timestamp": "2026-01-19T15:05:33.172815"
+  },
+  {
+    "id": 15,
+    "type": "PHQ-9",
+    "total_score": 16,
+    "severity": "moderate",
+    "depression_score": 16,
+    "anxiety_score": 2,
+    "stress_score": 23,
+    "risk_level": "high",
+    "recommendations": [
+      "Professional consultation recommended"
+    ],
+    "timestamp": "2026-01-20T15:05:33.172819"
+  },
+  {
+    "id": 16,
+    "type": "PHQ-9",
+    "total_score": 27,
+    "severity": "severe",
+    "depression_score": 27,
+    "anxiety_score": 18,
+    "stress_score": 13,
+    "risk_level": "high",
+    "recommendations": [
+      "Professional consultation recommended"
+    ],
+    "timestamp": "2026-01-03T15:05:33.172823"
+  },
+  {
+    "id": 17,
+    "type": "PHQ-9",
+    "total_score": 26,
+    "severity": "severe",
+    "depression_score": 26,
+    "anxiety_score": 16,
+    "stress_score": 6,
+    "risk_level": "high",
+    "recommendations": [
+      "Professional consultation recommended"
+    ],
+    "timestamp": "2026-03-16T15:05:33.172828"
+  },
+  {
+    "id": 18,
+    "type": "PHQ-9",
+    "total_score": 0,
+    "severity": "minimal",
+    "depression_score": 0,
+    "anxiety_score": 21,
+    "stress_score": 21,
+    "risk_level": "low",
+    "recommendations": [
+      "Self-care strategies suggested"
+    ],
+    "timestamp": "2025-11-17T15:05:33.172832"
+  },
+  {
+    "id": 19,
+    "type": "PHQ-9",
+    "total_score": 6,
+    "severity": "mild",
+    "depression_score": 6,
+    "anxiety_score": 20,
+    "stress_score": 19,
+    "risk_level": "moderate",
+    "recommendations": [
+      "Self-care strategies suggested"
+    ],
+    "timestamp": "2025-11-10T15:05:33.172836"
+  },
+  {
+    "id": 20,
+    "type": "PHQ-9",
+    "total_score": 2,
+    "severity": "minimal",
+    "depression_score": 2,
+    "anxiety_score": 11,
+    "stress_score": 30,
+    "risk_level": "low",
+    "recommendations": [
+      "Self-care strategies suggested"
+    ],
+    "timestamp": "2026-01-29T15:05:33.172841"
+  },
+  {
+    "id": 21,
+    "type": "PHQ-9",
+    "total_score": 12,
+    "severity": "moderate",
+    "depression_score": 12,
+    "anxiety_score": 10,
+    "stress_score": 3,
+    "risk_level": "moderate",
+    "recommendations": [
+      "Self-care strategies suggested"
+    ],
+    "timestamp": "2026-03-21T15:05:33.172845"
+  },
+  {
+    "id": 22,
+    "type": "PHQ-9",
+    "total_score": 25,
+    "severity": "severe",
+    "depression_score": 25,
+    "anxiety_score": 11,
+    "stress_score": 0,
+    "risk_level": "high",
+    "recommendations": [
+      "Professional consultation recommended"
+    ],
+    "timestamp": "2025-12-24T15:05:33.172850"
+  },
+  {
+    "id": 23,
+    "type": "PHQ-9",
+    "total_score": 20,
+    "severity": "moderately_severe",
+    "depression_score": 20,
+    "anxiety_score": 2,
+    "stress_score": 8,
+    "risk_level": "high",
+    "recommendations": [
+      "Professional consultation recommended"
+    ],
+    "timestamp": "2026-01-26T15:05:33.172854"
+  },
+  {
+    "id": 24,
+    "type": "PHQ-9",
+    "total_score": 5,
+    "severity": "minimal",
+    "depression_score": 5,
+    "anxiety_score": 10,
+    "stress_score": 36,
+    "risk_level": "moderate",
+    "recommendations": [
+      "Self-care strategies suggested"
+    ],
+    "timestamp": "2026-03-11T15:05:33.172859"
+  },
+  {
+    "id": 25,
+    "type": "PHQ-9",
+    "total_score": 16,
+    "severity": "moderate",
+    "depression_score": 16,
+    "anxiety_score": 20,
+    "stress_score": 13,
+    "risk_level": "high",
+    "recommendations": [
+      "Professional consultation recommended"
+    ],
+    "timestamp": "2026-01-10T15:05:33.172863"
+  },
+  {
+    "id": 26,
+    "type": "PHQ-9",
+    "total_score": 19,
+    "severity": "moderately_severe",
+    "depression_score": 19,
+    "anxiety_score": 15,
+    "stress_score": 12,
+    "risk_level": "high",
+    "recommendations": [
+      "Professional consultation recommended"
+    ],
+    "timestamp": "2026-01-13T15:05:33.172867"
+  },
+  {
+    "id": 27,
+    "type": "PHQ-9",
+    "total_score": 24,
+    "severity": "severe",
+    "depression_score": 24,
+    "anxiety_score": 17,
+    "stress_score": 40,
+    "risk_level": "high",
+    "recommendations": [
+      "Professional consultation recommended"
+    ],
+    "timestamp": "2025-10-22T15:05:33.172871"
+  },
+  {
+    "id": 28,
+    "type": "PHQ-9",
+    "total_score": 18,
+    "severity": "moderately_severe",
+    "depression_score": 18,
+    "anxiety_score": 5,
+    "stress_score": 31,
+    "risk_level": "high",
+    "recommendations": [
+      "Professional consultation recommended"
+    ],
+    "timestamp": "2025-12-20T15:05:33.172878"
+  },
+  {
+    "id": 29,
+    "type": "PHQ-9",
+    "total_score": 23,
+    "severity": "moderately_severe",
+    "depression_score": 23,
+    "anxiety_score": 7,
+    "stress_score": 27,
+    "risk_level": "high",
+    "recommendations": [
+      "Professional consultation recommended"
+    ],
+    "timestamp": "2025-11-09T15:05:33.172883"
+  },
+  {
+    "id": 30,
+    "type": "PHQ-9",
+    "total_score": 16,
+    "severity": "moderate",
+    "depression_score": 16,
+    "anxiety_score": 2,
+    "stress_score": 10,
+    "risk_level": "high",
+    "recommendations": [
+      "Professional consultation recommended"
+    ],
+    "timestamp": "2025-12-25T15:05:33.172887"
+  },
+  {
+    "id": 31,
+    "type": "PHQ-9",
+    "total_score": 3,
+    "severity": "minimal",
+    "depression_score": 3,
+    "anxiety_score": 12,
+    "stress_score": 23,
+    "risk_level": "low",
+    "recommendations": [
+      "Self-care strategies suggested"
+    ],
+    "timestamp": "2026-01-06T15:05:33.172892"
+  },
+  {
+    "id": 32,
+    "type": "PHQ-9",
+    "total_score": 14,
+    "severity": "moderate",
+    "depression_score": 14,
+    "anxiety_score": 8,
+    "stress_score": 33,
+    "risk_level": "moderate",
+    "recommendations": [
+      "Self-care strategies suggested"
+    ],
+    "timestamp": "2025-09-27T15:05:33.172896"
+  },
+  {
+    "id": 33,
+    "type": "PHQ-9",
+    "total_score": 8,
+    "severity": "mild",
+    "depression_score": 8,
+    "anxiety_score": 2,
+    "stress_score": 6,
+    "risk_level": "moderate",
+    "recommendations": [
+      "Self-care strategies suggested"
+    ],
+    "timestamp": "2025-10-21T15:05:33.172900"
+  },
+  {
+    "id": 34,
+    "type": "PHQ-9",
+    "total_score": 12,
+    "severity": "moderate",
+    "depression_score": 12,
+    "anxiety_score": 1,
+    "stress_score": 25,
+    "risk_level": "moderate",
+    "recommendations": [
+      "Self-care strategies suggested"
+    ],
+    "timestamp": "2025-10-05T15:05:33.172904"
+  },
+  {
+    "id": 35,
+    "type": "PHQ-9",
+    "total_score": 24,
+    "severity": "severe",
+    "depression_score": 24,
+    "anxiety_score": 1,
+    "stress_score": 4,
+    "risk_level": "high",
+    "recommendations": [
+      "Professional consultation recommended"
+    ],
+    "timestamp": "2026-03-02T15:05:33.172909"
+  },
+  {
+    "id": 36,
+    "type": "PHQ-9",
+    "total_score": 23,
+    "severity": "moderately_severe",
+    "depression_score": 23,
+    "anxiety_score": 17,
+    "stress_score": 3,
+    "risk_level": "high",
+    "recommendations": [
+      "Professional consultation recommended"
+    ],
+    "timestamp": "2026-01-02T15:05:33.172913"
+  },
+  {
+    "id": 37,
+    "type": "PHQ-9",
+    "total_score": 3,
+    "severity": "minimal",
+    "depression_score": 3,
+    "anxiety_score": 2,
+    "stress_score": 33,
+    "risk_level": "low",
+    "recommendations": [
+      "Self-care strategies suggested"
+    ],
+    "timestamp": "2026-02-26T15:05:33.172917"
+  },
+  {
+    "id": 38,
+    "type": "PHQ-9",
+    "total_score": 17,
+    "severity": "moderate",
+    "depression_score": 17,
+    "anxiety_score": 3,
+    "stress_score": 11,
+    "risk_level": "high",
+    "recommendations": [
+      "Professional consultation recommended"
+    ],
+    "timestamp": "2026-03-16T15:05:33.172921"
+  },
+  {
+    "id": 39,
+    "type": "PHQ-9",
+    "total_score": 3,
+    "severity": "minimal",
+    "depression_score": 3,
+    "anxiety_score": 19,
+    "stress_score": 19,
+    "risk_level": "low",
+    "recommendations": [
+      "Self-care strategies suggested"
+    ],
+    "timestamp": "2026-01-04T15:05:33.172925"
+  },
+  {
+    "id": 40,
+    "type": "PHQ-9",
+    "total_score": 19,
+    "severity": "moderately_severe",
+    "depression_score": 19,
+    "anxiety_score": 13,
+    "stress_score": 7,
+    "risk_level": "high",
+    "recommendations": [
+      "Professional consultation recommended"
+    ],
+    "timestamp": "2026-03-19T15:05:33.172930"
+  },
+  {
+    "id": 41,
+    "type": "PHQ-9",
+    "total_score": 23,
+    "severity": "moderately_severe",
+    "depression_score": 23,
+    "anxiety_score": 2,
+    "stress_score": 37,
+    "risk_level": "high",
+    "recommendations": [
+      "Professional consultation recommended"
+    ],
+    "timestamp": "2026-02-18T15:05:33.172934"
+  },
+  {
+    "id": 42,
+    "type": "PHQ-9",
+    "total_score": 22,
+    "severity": "moderately_severe",
+    "depression_score": 22,
+    "anxiety_score": 8,
+    "stress_score": 35,
+    "risk_level": "high",
+    "recommendations": [
+      "Professional consultation recommended"
+    ],
+    "timestamp": "2025-10-17T15:05:33.172938"
+  },
+  {
+    "id": 43,
+    "type": "PHQ-9",
+    "total_score": 19,
+    "severity": "moderately_severe",
+    "depression_score": 19,
+    "anxiety_score": 3,
+    "stress_score": 20,
+    "risk_level": "high",
+    "recommendations": [
+      "Professional consultation recommended"
+    ],
+    "timestamp": "2026-01-15T15:05:33.172942"
+  },
+  {
+    "id": 44,
+    "type": "PHQ-9",
+    "total_score": 4,
+    "severity": "minimal",
+    "depression_score": 4,
+    "anxiety_score": 18,
+    "stress_score": 13,
+    "risk_level": "low",
+    "recommendations": [
+      "Self-care strategies suggested"
+    ],
+    "timestamp": "2025-10-07T15:05:33.172946"
+  },
+  {
+    "id": 45,
+    "type": "PHQ-9",
+    "total_score": 19,
+    "severity": "moderately_severe",
+    "depression_score": 19,
+    "anxiety_score": 15,
+    "stress_score": 38,
+    "risk_level": "high",
+    "recommendations": [
+      "Professional consultation recommended"
+    ],
+    "timestamp": "2025-10-08T15:05:33.172950"
+  },
+  {
+    "id": 46,
+    "type": "PHQ-9",
+    "total_score": 10,
+    "severity": "mild",
+    "depression_score": 10,
+    "anxiety_score": 8,
+    "stress_score": 40,
+    "risk_level": "moderate",
+    "recommendations": [
+      "Self-care strategies suggested"
+    ],
+    "timestamp": "2025-11-28T15:05:33.172955"
+  },
+  {
+    "id": 47,
+    "type": "PHQ-9",
+    "total_score": 7,
+    "severity": "mild",
+    "depression_score": 7,
+    "anxiety_score": 18,
+    "stress_score": 25,
+    "risk_level": "moderate",
+    "recommendations": [
+      "Self-care strategies suggested"
+    ],
+    "timestamp": "2026-02-19T15:05:33.172959"
+  },
+  {
+    "id": 48,
+    "type": "PHQ-9",
+    "total_score": 3,
+    "severity": "minimal",
+    "depression_score": 3,
+    "anxiety_score": 11,
+    "stress_score": 28,
+    "risk_level": "low",
+    "recommendations": [
+      "Self-care strategies suggested"
+    ],
+    "timestamp": "2025-12-08T15:05:33.172963"
+  },
+  {
+    "id": 49,
+    "type": "PHQ-9",
+    "total_score": 22,
+    "severity": "moderately_severe",
+    "depression_score": 22,
+    "anxiety_score": 7,
+    "stress_score": 4,
+    "risk_level": "high",
+    "recommendations": [
+      "Professional consultation recommended"
+    ],
+    "timestamp": "2025-10-02T15:05:33.172968"
+  },
+  {
+    "id": 50,
+    "type": "PHQ-9",
+    "total_score": 13,
+    "severity": "moderate",
+    "depression_score": 13,
+    "anxiety_score": 1,
+    "stress_score": 16,
+    "risk_level": "moderate",
+    "recommendations": [
+      "Self-care strategies suggested"
+    ],
+    "timestamp": "2026-02-17T15:05:33.172973"
+  },
+  {
+    "id": 51,
+    "type": "PHQ-9",
+    "total_score": 12,
+    "severity": "moderate",
+    "depression_score": 12,
+    "anxiety_score": 18,
+    "stress_score": 32,
+    "risk_level": "moderate",
+    "recommendations": [
+      "Self-care strategies suggested"
+    ],
+    "timestamp": "2025-11-21T15:05:33.172995"
+  },
+  {
+    "id": 52,
+    "type": "PHQ-9",
+    "total_score": 9,
+    "severity": "mild",
+    "depression_score": 9,
+    "anxiety_score": 18,
+    "stress_score": 19,
+    "risk_level": "moderate",
+    "recommendations": [
+      "Self-care strategies suggested"
+    ],
+    "timestamp": "2025-12-22T15:05:33.172999"
+  },
+  {
+    "id": 53,
+    "type": "PHQ-9",
+    "total_score": 4,
+    "severity": "minimal",
+    "depression_score": 4,
+    "anxiety_score": 19,
+    "stress_score": 1,
+    "risk_level": "low",
+    "recommendations": [
+      "Self-care strategies suggested"
+    ],
+    "timestamp": "2025-10-14T15:05:33.173004"
+  },
+  {
+    "id": 54,
+    "type": "PHQ-9",
+    "total_score": 14,
+    "severity": "moderate",
+    "depression_score": 14,
+    "anxiety_score": 3,
+    "stress_score": 12,
+    "risk_level": "moderate",
+    "recommendations": [
+      "Self-care strategies suggested"
+    ],
+    "timestamp": "2025-12-23T15:05:33.173011"
+  },
+  {
+    "id": 55,
+    "type": "PHQ-9",
+    "total_score": 21,
+    "severity": "moderately_severe",
+    "depression_score": 21,
+    "anxiety_score": 0,
+    "stress_score": 32,
+    "risk_level": "high",
+    "recommendations": [
+      "Professional consultation recommended"
+    ],
+    "timestamp": "2025-10-03T15:05:33.173016"
+  },
+  {
+    "id": 56,
+    "type": "PHQ-9",
+    "total_score": 10,
+    "severity": "mild",
+    "depression_score": 10,
+    "anxiety_score": 16,
+    "stress_score": 40,
+    "risk_level": "moderate",
+    "recommendations": [
+      "Self-care strategies suggested"
+    ],
+    "timestamp": "2025-10-12T15:05:33.173020"
+  },
+  {
+    "id": 57,
+    "type": "PHQ-9",
+    "total_score": 23,
+    "severity": "moderately_severe",
+    "depression_score": 23,
+    "anxiety_score": 3,
+    "stress_score": 8,
+    "risk_level": "high",
+    "recommendations": [
+      "Professional consultation recommended"
+    ],
+    "timestamp": "2025-09-26T15:05:33.173024"
+  },
+  {
+    "id": 58,
+    "type": "PHQ-9",
+    "total_score": 21,
+    "severity": "moderately_severe",
+    "depression_score": 21,
+    "anxiety_score": 0,
+    "stress_score": 21,
+    "risk_level": "high",
+    "recommendations": [
+      "Professional consultation recommended"
+    ],
+    "timestamp": "2025-09-27T15:05:33.173029"
+  },
+  {
+    "id": 59,
+    "type": "PHQ-9",
+    "total_score": 18,
+    "severity": "moderately_severe",
+    "depression_score": 18,
+    "anxiety_score": 7,
+    "stress_score": 16,
+    "risk_level": "high",
+    "recommendations": [
+      "Professional consultation recommended"
+    ],
+    "timestamp": "2026-01-01T15:05:33.173033"
+  },
+  {
+    "id": 60,
+    "type": "PHQ-9",
+    "total_score": 6,
+    "severity": "mild",
+    "depression_score": 6,
+    "anxiety_score": 13,
+    "stress_score": 3,
+    "risk_level": "moderate",
+    "recommendations": [
+      "Self-care strategies suggested"
+    ],
+    "timestamp": "2026-03-14T15:05:33.173037"
+  },
+  {
+    "id": 61,
+    "type": "PHQ-9",
+    "total_score": 14,
+    "severity": "moderate",
+    "depression_score": 14,
+    "anxiety_score": 0,
+    "stress_score": 35,
+    "risk_level": "moderate",
+    "recommendations": [
+      "Self-care strategies suggested"
+    ],
+    "timestamp": "2026-01-15T15:05:33.173041"
+  },
+  {
+    "id": 62,
+    "type": "PHQ-9",
+    "total_score": 11,
+    "severity": "mild",
+    "depression_score": 11,
+    "anxiety_score": 2,
+    "stress_score": 19,
+    "risk_level": "moderate",
+    "recommendations": [
+      "Self-care strategies suggested"
+    ],
+    "timestamp": "2025-11-03T15:05:33.173046"
+  },
+  {
+    "id": 63,
+    "type": "PHQ-9",
+    "total_score": 26,
+    "severity": "severe",
+    "depression_score": 26,
+    "anxiety_score": 16,
+    "stress_score": 11,
+    "risk_level": "high",
+    "recommendations": [
+      "Professional consultation recommended"
+    ],
+    "timestamp": "2025-12-23T15:05:33.173050"
+  },
+  {
+    "id": 64,
+    "type": "PHQ-9",
+    "total_score": 22,
+    "severity": "moderately_severe",
+    "depression_score": 22,
+    "anxiety_score": 1,
+    "stress_score": 2,
+    "risk_level": "high",
+    "recommendations": [
+      "Professional consultation recommended"
+    ],
+    "timestamp": "2026-02-03T15:05:33.173054"
+  },
+  {
+    "id": 65,
+    "type": "PHQ-9",
+    "total_score": 12,
+    "severity": "moderate",
+    "depression_score": 12,
+    "anxiety_score": 21,
+    "stress_score": 38,
+    "risk_level": "moderate",
+    "recommendations": [
+      "Self-care strategies suggested"
+    ],
+    "timestamp": "2026-02-20T15:05:33.173058"
+  },
+  {
+    "id": 66,
+    "type": "PHQ-9",
+    "total_score": 4,
+    "severity": "minimal",
+    "depression_score": 4,
+    "anxiety_score": 5,
+    "stress_score": 28,
+    "risk_level": "low",
+    "recommendations": [
+      "Self-care strategies suggested"
+    ],
+    "timestamp": "2026-02-04T15:05:33.173063"
+  },
+  {
+    "id": 67,
+    "type": "PHQ-9",
+    "total_score": 8,
+    "severity": "mild",
+    "depression_score": 8,
+    "anxiety_score": 6,
+    "stress_score": 25,
+    "risk_level": "moderate",
+    "recommendations": [
+      "Self-care strategies suggested"
+    ],
+    "timestamp": "2025-10-07T15:05:33.173070"
+  },
+  {
+    "id": 68,
+    "type": "PHQ-9",
+    "total_score": 19,
+    "severity": "moderately_severe",
+    "depression_score": 19,
+    "anxiety_score": 10,
+    "stress_score": 2,
+    "risk_level": "high",
+    "recommendations": [
+      "Professional consultation recommended"
+    ],
+    "timestamp": "2026-01-11T15:05:33.173074"
+  },
+  {
+    "id": 69,
+    "type": "PHQ-9",
+    "total_score": 6,
+    "severity": "mild",
+    "depression_score": 6,
+    "anxiety_score": 1,
+    "stress_score": 1,
+    "risk_level": "moderate",
+    "recommendations": [
+      "Self-care strategies suggested"
+    ],
+    "timestamp": "2026-03-17T15:05:33.173078"
+  },
+  {
+    "id": 70,
+    "type": "PHQ-9",
+    "total_score": 6,
+    "severity": "mild",
+    "depression_score": 6,
+    "anxiety_score": 20,
+    "stress_score": 37,
+    "risk_level": "moderate",
+    "recommendations": [
+      "Self-care strategies suggested"
+    ],
+    "timestamp": "2026-02-20T15:05:33.173083"
+  },
+  {
+    "id": 71,
+    "type": "PHQ-9",
+    "total_score": 16,
+    "severity": "moderate",
+    "depression_score": 16,
+    "anxiety_score": 0,
+    "stress_score": 23,
+    "risk_level": "high",
+    "recommendations": [
+      "Professional consultation recommended"
+    ],
+    "timestamp": "2026-03-21T15:05:33.173087"
+  },
+  {
+    "id": 72,
+    "type": "PHQ-9",
+    "total_score": 8,
+    "severity": "mild",
+    "depression_score": 8,
+    "anxiety_score": 6,
+    "stress_score": 2,
+    "risk_level": "moderate",
+    "recommendations": [
+      "Self-care strategies suggested"
+    ],
+    "timestamp": "2026-01-01T15:05:33.173091"
+  },
+  {
+    "id": 73,
+    "type": "PHQ-9",
+    "total_score": 25,
+    "severity": "severe",
+    "depression_score": 25,
+    "anxiety_score": 7,
+    "stress_score": 6,
+    "risk_level": "high",
+    "recommendations": [
+      "Professional consultation recommended"
+    ],
+    "timestamp": "2025-11-06T15:05:33.173095"
+  },
+  {
+    "id": 74,
+    "type": "PHQ-9",
+    "total_score": 3,
+    "severity": "minimal",
+    "depression_score": 3,
+    "anxiety_score": 6,
+    "stress_score": 6,
+    "risk_level": "low",
+    "recommendations": [
+      "Self-care strategies suggested"
+    ],
+    "timestamp": "2026-02-07T15:05:33.173100"
+  },
+  {
+    "id": 75,
+    "type": "PHQ-9",
+    "total_score": 20,
+    "severity": "moderately_severe",
+    "depression_score": 20,
+    "anxiety_score": 12,
+    "stress_score": 29,
+    "risk_level": "high",
+    "recommendations": [
+      "Professional consultation recommended"
+    ],
+    "timestamp": "2026-03-17T15:05:33.173104"
+  },
+  {
+    "id": 76,
+    "type": "PHQ-9",
+    "total_score": 14,
+    "severity": "moderate",
+    "depression_score": 14,
+    "anxiety_score": 16,
+    "stress_score": 38,
+    "risk_level": "moderate",
+    "recommendations": [
+      "Self-care strategies suggested"
+    ],
+    "timestamp": "2025-10-10T15:05:33.173108"
+  },
+  {
+    "id": 77,
+    "type": "PHQ-9",
+    "total_score": 24,
+    "severity": "severe",
+    "depression_score": 24,
+    "anxiety_score": 9,
+    "stress_score": 8,
+    "risk_level": "high",
+    "recommendations": [
+      "Professional consultation recommended"
+    ],
+    "timestamp": "2025-11-28T15:05:33.173112"
+  },
+  {
+    "id": 78,
+    "type": "PHQ-9",
+    "total_score": 11,
+    "severity": "mild",
+    "depression_score": 11,
+    "anxiety_score": 8,
+    "stress_score": 23,
+    "risk_level": "moderate",
+    "recommendations": [
+      "Self-care strategies suggested"
+    ],
+    "timestamp": "2025-12-12T15:05:33.173117"
+  },
+  {
+    "id": 79,
+    "type": "PHQ-9",
+    "total_score": 11,
+    "severity": "mild",
+    "depression_score": 11,
+    "anxiety_score": 10,
+    "stress_score": 1,
+    "risk_level": "moderate",
+    "recommendations": [
+      "Self-care strategies suggested"
+    ],
+    "timestamp": "2025-10-29T15:05:33.173121"
+  },
+  {
+    "id": 80,
+    "type": "PHQ-9",
+    "total_score": 25,
+    "severity": "severe",
+    "depression_score": 25,
+    "anxiety_score": 8,
+    "stress_score": 36,
+    "risk_level": "high",
+    "recommendations": [
+      "Professional consultation recommended"
+    ],
+    "timestamp": "2025-11-14T15:05:33.173125"
+  },
+  {
+    "id": 81,
+    "type": "PHQ-9",
+    "total_score": 12,
+    "severity": "moderate",
+    "depression_score": 12,
+    "anxiety_score": 1,
+    "stress_score": 39,
+    "risk_level": "moderate",
+    "recommendations": [
+      "Self-care strategies suggested"
+    ],
+    "timestamp": "2025-10-24T15:05:33.173129"
+  },
+  {
+    "id": 82,
+    "type": "PHQ-9",
+    "total_score": 3,
+    "severity": "minimal",
+    "depression_score": 3,
+    "anxiety_score": 12,
+    "stress_score": 4,
+    "risk_level": "low",
+    "recommendations": [
+      "Self-care strategies suggested"
+    ],
+    "timestamp": "2025-11-09T15:05:33.173133"
+  },
+  {
+    "id": 83,
+    "type": "PHQ-9",
+    "total_score": 17,
+    "severity": "moderate",
+    "depression_score": 17,
+    "anxiety_score": 19,
+    "stress_score": 14,
+    "risk_level": "high",
+    "recommendations": [
+      "Professional consultation recommended"
+    ],
+    "timestamp": "2025-12-24T15:05:33.173137"
+  },
+  {
+    "id": 84,
+    "type": "PHQ-9",
+    "total_score": 6,
+    "severity": "mild",
+    "depression_score": 6,
+    "anxiety_score": 16,
+    "stress_score": 7,
+    "risk_level": "moderate",
+    "recommendations": [
+      "Self-care strategies suggested"
+    ],
+    "timestamp": "2026-01-20T15:05:33.173142"
+  },
+  {
+    "id": 85,
+    "type": "PHQ-9",
+    "total_score": 10,
+    "severity": "mild",
+    "depression_score": 10,
+    "anxiety_score": 6,
+    "stress_score": 33,
+    "risk_level": "moderate",
+    "recommendations": [
+      "Self-care strategies suggested"
+    ],
+    "timestamp": "2025-12-25T15:05:33.173146"
+  },
+  {
+    "id": 86,
+    "type": "PHQ-9",
+    "total_score": 7,
+    "severity": "mild",
+    "depression_score": 7,
+    "anxiety_score": 5,
+    "stress_score": 17,
+    "risk_level": "moderate",
+    "recommendations": [
+      "Self-care strategies suggested"
+    ],
+    "timestamp": "2026-02-27T15:05:33.173150"
+  },
+  {
+    "id": 87,
+    "type": "PHQ-9",
+    "total_score": 16,
+    "severity": "moderate",
+    "depression_score": 16,
+    "anxiety_score": 14,
+    "stress_score": 12,
+    "risk_level": "high",
+    "recommendations": [
+      "Professional consultation recommended"
+    ],
+    "timestamp": "2025-12-25T15:05:33.173157"
+  },
+  {
+    "id": 88,
+    "type": "PHQ-9",
+    "total_score": 16,
+    "severity": "moderate",
+    "depression_score": 16,
+    "anxiety_score": 5,
+    "stress_score": 17,
+    "risk_level": "high",
+    "recommendations": [
+      "Professional consultation recommended"
+    ],
+    "timestamp": "2025-12-17T15:05:33.173161"
+  },
+  {
+    "id": 89,
+    "type": "PHQ-9",
+    "total_score": 11,
+    "severity": "mild",
+    "depression_score": 11,
+    "anxiety_score": 20,
+    "stress_score": 29,
+    "risk_level": "moderate",
+    "recommendations": [
+      "Self-care strategies suggested"
+    ],
+    "timestamp": "2025-11-19T15:05:33.173166"
+  },
+  {
+    "id": 90,
+    "type": "PHQ-9",
+    "total_score": 17,
+    "severity": "moderate",
+    "depression_score": 17,
+    "anxiety_score": 13,
+    "stress_score": 32,
+    "risk_level": "high",
+    "recommendations": [
+      "Professional consultation recommended"
+    ],
+    "timestamp": "2025-10-28T15:05:33.173170"
+  },
+  {
+    "id": 91,
+    "type": "PHQ-9",
+    "total_score": 12,
+    "severity": "moderate",
+    "depression_score": 12,
+    "anxiety_score": 7,
+    "stress_score": 31,
+    "risk_level": "moderate",
+    "recommendations": [
+      "Self-care strategies suggested"
+    ],
+    "timestamp": "2025-11-28T15:05:33.173174"
+  },
+  {
+    "id": 92,
+    "type": "PHQ-9",
+    "total_score": 15,
+    "severity": "moderate",
+    "depression_score": 15,
+    "anxiety_score": 12,
+    "stress_score": 31,
+    "risk_level": "high",
+    "recommendations": [
+      "Professional consultation recommended"
+    ],
+    "timestamp": "2026-02-12T15:05:33.173178"
+  },
+  {
+    "id": 93,
+    "type": "PHQ-9",
+    "total_score": 16,
+    "severity": "moderate",
+    "depression_score": 16,
+    "anxiety_score": 9,
+    "stress_score": 5,
+    "risk_level": "high",
+    "recommendations": [
+      "Professional consultation recommended"
+    ],
+    "timestamp": "2025-11-16T15:05:33.173183"
+  },
+  {
+    "id": 94,
+    "type": "PHQ-9",
+    "total_score": 8,
+    "severity": "mild",
+    "depression_score": 8,
+    "anxiety_score": 10,
+    "stress_score": 20,
+    "risk_level": "moderate",
+    "recommendations": [
+      "Self-care strategies suggested"
+    ],
+    "timestamp": "2026-02-18T15:05:33.173187"
+  },
+  {
+    "id": 95,
+    "type": "PHQ-9",
+    "total_score": 20,
+    "severity": "moderately_severe",
+    "depression_score": 20,
+    "anxiety_score": 0,
+    "stress_score": 14,
+    "risk_level": "high",
+    "recommendations": [
+      "Professional consultation recommended"
+    ],
+    "timestamp": "2026-01-18T15:05:33.173191"
+  },
+  {
+    "id": 96,
+    "type": "PHQ-9",
+    "total_score": 21,
+    "severity": "moderately_severe",
+    "depression_score": 21,
+    "anxiety_score": 16,
+    "stress_score": 33,
+    "risk_level": "high",
+    "recommendations": [
+      "Professional consultation recommended"
+    ],
+    "timestamp": "2026-02-24T15:05:33.173195"
+  },
+  {
+    "id": 97,
+    "type": "PHQ-9",
+    "total_score": 11,
+    "severity": "mild",
+    "depression_score": 11,
+    "anxiety_score": 12,
+    "stress_score": 21,
+    "risk_level": "moderate",
+    "recommendations": [
+      "Self-care strategies suggested"
+    ],
+    "timestamp": "2025-12-28T15:05:33.173200"
+  },
+  {
+    "id": 98,
+    "type": "PHQ-9",
+    "total_score": 6,
+    "severity": "mild",
+    "depression_score": 6,
+    "anxiety_score": 14,
+    "stress_score": 5,
+    "risk_level": "moderate",
+    "recommendations": [
+      "Self-care strategies suggested"
+    ],
+    "timestamp": "2025-11-12T15:05:33.173204"
+  },
+  {
+    "id": 99,
+    "type": "PHQ-9",
+    "total_score": 24,
+    "severity": "severe",
+    "depression_score": 24,
+    "anxiety_score": 12,
+    "stress_score": 20,
+    "risk_level": "high",
+    "recommendations": [
+      "Professional consultation recommended"
+    ],
+    "timestamp": "2026-02-06T15:05:33.173208"
+  },
+  {
+    "id": 100,
+    "type": "PHQ-9",
+    "total_score": 11,
+    "severity": "mild",
+    "depression_score": 11,
+    "anxiety_score": 0,
+    "stress_score": 2,
+    "risk_level": "moderate",
+    "recommendations": [
+      "Self-care strategies suggested"
+    ],
+    "timestamp": "2026-03-12T15:05:33.173212"
+  }
+]

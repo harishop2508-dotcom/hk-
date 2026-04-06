@@ -1,0 +1,34 @@
+# Flask API
+flask==3.0.2
+flask-cors==4.0.0
+python-dotenv==1.0.1
+requests==2.31.0
+
+# ── face_emotion.py dependencies ──────────────────────────────────
+opencv-python==4.9.0.80
+numpy==1.26.4
+# keras / tensorflow for emotion_model.hdf5
+tensorflow==2.15.0
+keras==2.15.0
+
+# ── voice_to_text.py dependencies ─────────────────────────────────
+SpeechRecognition==3.10.1
+pyaudio==0.2.14          # microphone input
+pydub==0.25.1            # audio format conversion
+# Optional: openai-whisper (offline fallback)
+# openai-whisper==20231117
+
+# ── Audio processing ───────────────────────────────────────────────
+librosa==0.10.1
+soundfile==0.12.1
+
+# ── Image processing ───────────────────────────────────────────────
+Pillow==10.2.0
+
+# ── Optional: DeepFace (advanced facial analysis) ─────────────────
+# deepface==0.0.93
+
+# ── Data ──────────────────────────────────────────────────────────
+pandas==2.2.1
+scikit-learn==1.4.1
+scipy==1.12.0

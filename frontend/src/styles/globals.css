@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,300;0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;0,14..32,800;1,14..32,400&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Default Professional Theme ────────────────────────────────── */
+:root {
+  --void:    #f8fafc;
+  --navy:    #f1f5f9;
+  --panel:   #ffffff;
+  --border:  #e2e8f0;
+  --muted:   #cbd5e1;
+  --accent:  #2563eb;
+  --pulse:   #7c3aed;
+  --emerald: #059669;
+  --amber:   #d97706;
+  --coral:   #dc2626;
+  --text-1:  #0f172a;
+  --text-2:  #334155;
+  --text-3:  #64748b;
+  --shadow:  0 1px 4px rgba(0,0,0,0.08);
+}
+
+/* ── Reset ─────────────────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body, #root {
+  height: 100%;
+  background: var(--void) !important;
+  color: var(--text-1) !important;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  font-size: 15px;          /* ← Base font size increased from 14px */
+  line-height: 1.6;
+  overflow: hidden;
+}
+
+/* ── Scrollbar ─────────────────────────────────────────────────── */
+::-webkit-scrollbar { width:7px; height:7px; }
+::-webkit-scrollbar-track { background:var(--void); }
+::-webkit-scrollbar-thumb { background:var(--border); border-radius:4px; }
+::-webkit-scrollbar-thumb:hover { background:var(--muted); }
+
+/* ── Typography ─────────────────────────────────────────────────── */
+.font-display { font-family:'Inter',sans-serif; font-weight:700; }
+.font-mono    { font-family:'JetBrains Mono',monospace; }
+
+h1 { font-size:24px; font-weight:800; color:var(--text-1); }
+h2 { font-size:20px; font-weight:700; color:var(--text-1); }
+h3 { font-size:17px; font-weight:600; color:var(--text-1); }
+p  { font-size:15px; color:var(--text-2); }
+
+/* ── Electron drag ─────────────────────────────────────────────── */
+.drag-region { -webkit-app-region:drag; user-select:none; }
+.no-drag     { -webkit-app-region:no-drag; }
+
+/* ── Focus rings ────────────────────────────────────────────────── */
+input:focus, textarea:focus, select:focus, button:focus-visible {
+  outline:2px solid var(--accent); outline-offset:2px;
+}
+
+/* ── Buttons ─────────────────────────────────────────────────────── */
+button { transition:all 0.15s ease; cursor:pointer; border:none; background:none; font-size:15px; }
+button:disabled { cursor:not-allowed; opacity:0.5; }
+
+/* ── Recharts ────────────────────────────────────────────────────── */
+.recharts-cartesian-grid-horizontal line,
+.recharts-cartesian-grid-vertical   line { stroke:var(--border) !important; }
+.recharts-text { fill:var(--text-3) !important; font-family:'Inter',sans-serif; font-size:12px; }
+
+/* ── Selection ───────────────────────────────────────────────────── */
+::selection { background:var(--accent); color:#fff; }
+
+/* ── Animations ──────────────────────────────────────────────────── */
+@keyframes spin      { from{transform:rotate(0deg)} to{transform:rotate(360deg)} }
+@keyframes pulse-dot { 0%,100%{opacity:1} 50%{opacity:0.3} }
+@keyframes shimmer   { 0%{background-position:-200% center} 100%{background-position:200% center} }
+@keyframes slide-up  { from{opacity:0;transform:translateY(16px)} to{opacity:1;transform:translateY(0)} }
+
+.animate-spin-slow    { animation:spin 3s linear infinite; }
+.animate-pulse-dot    { animation:pulse-dot 1s ease infinite; }
+.animate-shimmer      { background:linear-gradient(90deg,var(--border) 0%,var(--navy) 50%,var(--border) 100%); background-size:200%; animation:shimmer 1.5s ease infinite; }
+.animate-slide-up     { animation:slide-up 0.35s ease forwards; }
+
+/* ── Range input ─────────────────────────────────────────────────── */
+input[type="range"] {
+  -webkit-appearance:none; height:6px; border-radius:3px; background:var(--border); cursor:pointer;
+}
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance:none; width:18px; height:18px; border-radius:50%;
+  background:var(--accent); border:2px solid #fff; box-shadow:0 1px 4px rgba(0,0,0,0.2); cursor:pointer;
+}
+
+/* ── Cards ───────────────────────────────────────────────────────── */
+.card {
+  background:var(--panel); border:1px solid var(--border); border-radius:16px; box-shadow:var(--shadow);
+}
+
+/* ── Nav active ──────────────────────────────────────────────────── */
+.active-nav { font-weight:700; }
+
+/* ── Input base ──────────────────────────────────────────────────── */
+input[type="text"], input[type="email"], input[type="password"],
+input[type="number"], textarea, select {
+  font-family:'Inter',sans-serif; font-size:15px;
+}

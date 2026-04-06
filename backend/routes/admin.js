@@ -1,0 +1,12 @@
+const express = require('express');
+const router  = express.Router();
+const ctrl    = require('../controllers/adminController');
+const { protect, adminOnly } = require('../middleware/auth');
+router.use(protect, adminOnly);
+router.get('/stats',         ctrl.getStats);
+router.get('/users',         ctrl.getUsers);
+router.get('/health',        ctrl.getSystemHealth);
+router.get('/datasets',      ctrl.getDatasets);
+router.get('/login-logs',    async (req, res) => { const User = require('../models/User'); const users = await User.find({}, 'name email loginHistory').limit(20); res.json({ logs: users.flatMap(u => (u.loginHistory || []).map(l => ({ user: u.name, email: u.email, ...l }))) }); });
+router.get('/alerts',        async (req, res) => { const Alert = require('../models/Alert'); const alerts = await Alert.find().populate('user','name email').sort({ createdAt:-1 }).limit(100); res.json({ alerts }); });
+module.exports = router;

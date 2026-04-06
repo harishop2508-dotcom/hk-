@@ -1,0 +1,14 @@
+node_modules/
+dist/
+dist-electron/
+.env
+*.log
+__pycache__/
+*.pyc
+.venv/
+venv/
+model_cache/
+*.wav
+*.mp4
+.DS_Store
+coverage/

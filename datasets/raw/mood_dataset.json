@@ -1,0 +1,1002 @@
+[
+  {
+    "id": 1,
+    "score": 7,
+    "emotion": "disgust",
+    "note": "Anxious about tomorrow",
+    "sleep_hours": 6.3,
+    "exercise": true,
+    "stress_level": 2,
+    "timestamp": "2025-10-13T15:05:33.175065"
+  },
+  {
+    "id": 2,
+    "score": 2,
+    "emotion": "disgust",
+    "note": "Anxious about tomorrow",
+    "sleep_hours": 4.4,
+    "exercise": false,
+    "stress_level": 6,
+    "timestamp": "2025-10-25T15:05:33.175078"
+  },
+  {
+    "id": 3,
+    "score": 5,
+    "emotion": "sadness",
+    "note": "Relaxed and calm",
+    "sleep_hours": 8.5,
+    "exercise": false,
+    "stress_level": 10,
+    "timestamp": "2026-03-13T15:05:33.175085"
+  },
+  {
+    "id": 4,
+    "score": 10,
+    "emotion": "joy",
+    "note": "Anxious about tomorrow",
+    "sleep_hours": 8.8,
+    "exercise": false,
+    "stress_level": 5,
+    "timestamp": "2026-01-17T15:05:33.175091"
+  },
+  {
+    "id": 5,
+    "score": 10,
+    "emotion": "neutral",
+    "note": "Anxious about tomorrow",
+    "sleep_hours": 4.4,
+    "exercise": true,
+    "stress_level": 1,
+    "timestamp": "2026-01-15T15:05:33.175102"
+  },
+  {
+    "id": 6,
+    "score": 10,
+    "emotion": "joy",
+    "note": "Anxious about tomorrow",
+    "sleep_hours": 5.2,
+    "exercise": true,
+    "stress_level": 4,
+    "timestamp": "2025-10-28T15:05:33.175107"
+  },
+  {
+    "id": 7,
+    "score": 5,
+    "emotion": "anger",
+    "note": "Stressed from work",
+    "sleep_hours": 7.0,
+    "exercise": false,
+    "stress_level": 4,
+    "timestamp": "2025-10-21T15:05:33.175113"
+  },
+  {
+    "id": 8,
+    "score": 3,
+    "emotion": "disgust",
+    "note": "Had a rough day",
+    "sleep_hours": 8.9,
+    "exercise": false,
+    "stress_level": 2,
+    "timestamp": "2026-02-13T15:05:33.175119"
+  },
+  {
+    "id": 9,
+    "score": 3,
+    "emotion": "disgust",
+    "note": "Stressed from work",
+    "sleep_hours": 6.7,
+    "exercise": true,
+    "stress_level": 9,
+    "timestamp": "2026-02-23T15:05:33.175124"
+  },
+  {
+    "id": 10,
+    "score": 10,
+    "emotion": "fear",
+    "note": "Had a rough day",
+    "sleep_hours": 6.5,
+    "exercise": false,
+    "stress_level": 8,
+    "timestamp": "2026-01-18T15:05:33.175129"
+  },
+  {
+    "id": 11,
+    "score": 4,
+    "emotion": "neutral",
+    "note": "Stressed from work",
+    "sleep_hours": 7.6,
+    "exercise": true,
+    "stress_level": 8,
+    "timestamp": "2025-12-01T15:05:33.175134"
+  },
+  {
+    "id": 12,
+    "score": 4,
+    "emotion": "joy",
+    "note": "Relaxed and calm",
+    "sleep_hours": 7.2,
+    "exercise": false,
+    "stress_level": 1,
+    "timestamp": "2026-01-31T15:05:33.175139"
+  },
+  {
+    "id": 13,
+    "score": 1,
+    "emotion": "joy",
+    "note": "Anxious about tomorrow",
+    "sleep_hours": 6.7,
+    "exercise": false,
+    "stress_level": 8,
+    "timestamp": "2025-12-06T15:05:33.175145"
+  },
+  {
+    "id": 14,
+    "score": 8,
+    "emotion": "disgust",
+    "note": "Anxious about tomorrow",
+    "sleep_hours": 6.6,
+    "exercise": true,
+    "stress_level": 8,
+    "timestamp": "2026-01-23T15:05:33.175150"
+  },
+  {
+    "id": 15,
+    "score": 4,
+    "emotion": "neutral",
+    "note": "Had a rough day",
+    "sleep_hours": 8.8,
+    "exercise": true,
+    "stress_level": 4,
+    "timestamp": "2025-09-25T15:05:33.175155"
+  },
+  {
+    "id": 16,
+    "score": 10,
+    "emotion": "sadness",
+    "note": "Feeling good today",
+    "sleep_hours": 5.2,
+    "exercise": false,
+    "stress_level": 1,
+    "timestamp": "2025-11-04T15:05:33.175160"
+  },
+  {
+    "id": 17,
+    "score": 10,
+    "emotion": "sadness",
+    "note": "Had a rough day",
+    "sleep_hours": 7.2,
+    "exercise": true,
+    "stress_level": 3,
+    "timestamp": "2025-12-13T15:05:33.175165"
+  },
+  {
+    "id": 18,
+    "score": 8,
+    "emotion": "joy",
+    "note": "Anxious about tomorrow",
+    "sleep_hours": 4.6,
+    "exercise": false,
+    "stress_level": 7,
+    "timestamp": "2026-01-08T15:05:33.175170"
+  },
+  {
+    "id": 19,
+    "score": 5,
+    "emotion": "sadness",
+    "note": "Had a rough day",
+    "sleep_hours": 4.8,
+    "exercise": true,
+    "stress_level": 5,
+    "timestamp": "2026-02-10T15:05:33.175175"
+  },
+  {
+    "id": 20,
+    "score": 9,
+    "emotion": "joy",
+    "note": "Anxious about tomorrow",
+    "sleep_hours": 8.5,
+    "exercise": false,
+    "stress_level": 2,
+    "timestamp": "2026-01-28T15:05:33.175180"
+  },
+  {
+    "id": 21,
+    "score": 7,
+    "emotion": "surprise",
+    "note": "Anxious about tomorrow",
+    "sleep_hours": 6.0,
+    "exercise": false,
+    "stress_level": 5,
+    "timestamp": "2025-12-01T15:05:33.175186"
+  },
+  {
+    "id": 22,
+    "score": 10,
+    "emotion": "surprise",
+    "note": "Had a rough day",
+    "sleep_hours": 7.0,
+    "exercise": false,
+    "stress_level": 2,
+    "timestamp": "2026-01-23T15:05:33.175191"
+  },
+  {
+    "id": 23,
+    "score": 7,
+    "emotion": "disgust",
+    "note": "Had a rough day",
+    "sleep_hours": 7.8,
+    "exercise": false,
+    "stress_level": 6,
+    "timestamp": "2025-12-20T15:05:33.175196"
+  },
+  {
+    "id": 24,
+    "score": 7,
+    "emotion": "fear",
+    "note": "Anxious about tomorrow",
+    "sleep_hours": 4.9,
+    "exercise": true,
+    "stress_level": 6,
+    "timestamp": "2025-09-30T15:05:33.175201"
+  },
+  {
+    "id": 25,
+    "score": 9,
+    "emotion": "anger",
+    "note": "Anxious about tomorrow",
+    "sleep_hours": 4.3,
+    "exercise": true,
+    "stress_level": 2,
+    "timestamp": "2025-09-30T15:05:33.175206"
+  },
+  {
+    "id": 26,
+    "score": 7,
+    "emotion": "sadness",
+    "note": "Anxious about tomorrow",
+    "sleep_hours": 4.7,
+    "exercise": true,
+    "stress_level": 8,
+    "timestamp": "2026-03-14T15:05:33.175211"
+  },
+  {
+    "id": 27,
+    "score": 10,
+    "emotion": "fear",
+    "note": "Anxious about tomorrow",
+    "sleep_hours": 7.3,
+    "exercise": false,
+    "stress_level": 8,
+    "timestamp": "2026-03-21T15:05:33.175216"
+  },
+  {
+    "id": 28,
+    "score": 8,
+    "emotion": "joy",
+    "note": "Anxious about tomorrow",
+    "sleep_hours": 5.1,
+    "exercise": true,
+    "stress_level": 1,
+    "timestamp": "2025-11-17T15:05:33.175222"
+  },
+  {
+    "id": 29,
+    "score": 7,
+    "emotion": "joy",
+    "note": "Had a rough day",
+    "sleep_hours": 7.2,
+    "exercise": true,
+    "stress_level": 5,
+    "timestamp": "2025-10-11T15:05:33.175227"
+  },
+  {
+    "id": 30,
+    "score": 3,
+    "emotion": "fear",
+    "note": "Stressed from work",
+    "sleep_hours": 5.0,
+    "exercise": true,
+    "stress_level": 4,
+    "timestamp": "2026-01-03T15:05:33.175232"
+  },
+  {
+    "id": 31,
+    "score": 4,
+    "emotion": "neutral",
+    "note": "Anxious about tomorrow",
+    "sleep_hours": 4.2,
+    "exercise": false,
+    "stress_level": 6,
+    "timestamp": "2026-02-11T15:05:33.175237"
+  },
+  {
+    "id": 32,
+    "score": 2,
+    "emotion": "neutral",
+    "note": "Had a rough day",
+    "sleep_hours": 5.8,
+    "exercise": false,
+    "stress_level": 2,
+    "timestamp": "2025-10-01T15:05:33.175242"
+  },
+  {
+    "id": 33,
+    "score": 1,
+    "emotion": "joy",
+    "note": "Anxious about tomorrow",
+    "sleep_hours": 5.8,
+    "exercise": false,
+    "stress_level": 10,
+    "timestamp": "2025-12-19T15:05:33.175247"
+  },
+  {
+    "id": 34,
+    "score": 5,
+    "emotion": "neutral",
+    "note": "Had a rough day",
+    "sleep_hours": 8.1,
+    "exercise": true,
+    "stress_level": 2,
+    "timestamp": "2026-02-25T15:05:33.175253"
+  },
+  {
+    "id": 35,
+    "score": 6,
+    "emotion": "surprise",
+    "note": "Relaxed and calm",
+    "sleep_hours": 7.3,
+    "exercise": false,
+    "stress_level": 2,
+    "timestamp": "2026-01-13T15:05:33.175258"
+  },
+  {
+    "id": 36,
+    "score": 4,
+    "emotion": "fear",
+    "note": "Anxious about tomorrow",
+    "sleep_hours": 7.0,
+    "exercise": false,
+    "stress_level": 2,
+    "timestamp": "2025-10-29T15:05:33.175263"
+  },
+  {
+    "id": 37,
+    "score": 4,
+    "emotion": "anger",
+    "note": "Relaxed and calm",
+    "sleep_hours": 7.4,
+    "exercise": true,
+    "stress_level": 2,
+    "timestamp": "2026-02-04T15:05:33.175268"
+  },
+  {
+    "id": 38,
+    "score": 7,
+    "emotion": "neutral",
+    "note": "Had a rough day",
+    "sleep_hours": 7.3,
+    "exercise": false,
+    "stress_level": 9,
+    "timestamp": "2025-12-08T15:05:33.175273"
+  },
+  {
+    "id": 39,
+    "score": 4,
+    "emotion": "disgust",
+    "note": "Anxious about tomorrow",
+    "sleep_hours": 8.4,
+    "exercise": true,
+    "stress_level": 4,
+    "timestamp": "2026-01-16T15:05:33.175278"
+  },
+  {
+    "id": 40,
+    "score": 1,
+    "emotion": "sadness",
+    "note": "Feeling good today",
+    "sleep_hours": 7.5,
+    "exercise": true,
+    "stress_level": 1,
+    "timestamp": "2026-01-20T15:05:33.175283"
+  },
+  {
+    "id": 41,
+    "score": 10,
+    "emotion": "disgust",
+    "note": "Relaxed and calm",
+    "sleep_hours": 9.0,
+    "exercise": false,
+    "stress_level": 8,
+    "timestamp": "2025-11-08T15:05:33.175288"
+  },
+  {
+    "id": 42,
+    "score": 8,
+    "emotion": "disgust",
+    "note": "Had a rough day",
+    "sleep_hours": 4.2,
+    "exercise": true,
+    "stress_level": 2,
+    "timestamp": "2026-03-20T15:05:33.175293"
+  },
+  {
+    "id": 43,
+    "score": 1,
+    "emotion": "fear",
+    "note": "Stressed from work",
+    "sleep_hours": 7.2,
+    "exercise": true,
+    "stress_level": 7,
+    "timestamp": "2025-10-04T15:05:33.175298"
+  },
+  {
+    "id": 44,
+    "score": 6,
+    "emotion": "joy",
+    "note": "Feeling good today",
+    "sleep_hours": 6.1,
+    "exercise": true,
+    "stress_level": 3,
+    "timestamp": "2026-02-14T15:05:33.175303"
+  },
+  {
+    "id": 45,
+    "score": 3,
+    "emotion": "sadness",
+    "note": "Had a rough day",
+    "sleep_hours": 4.6,
+    "exercise": false,
+    "stress_level": 9,
+    "timestamp": "2026-01-21T15:05:33.175308"
+  },
+  {
+    "id": 46,
+    "score": 1,
+    "emotion": "joy",
+    "note": "Feeling good today",
+    "sleep_hours": 4.8,
+    "exercise": false,
+    "stress_level": 4,
+    "timestamp": "2025-12-03T15:05:33.175313"
+  },
+  {
+    "id": 47,
+    "score": 7,
+    "emotion": "disgust",
+    "note": "Anxious about tomorrow",
+    "sleep_hours": 5.9,
+    "exercise": true,
+    "stress_level": 8,
+    "timestamp": "2026-02-03T15:05:33.175319"
+  },
+  {
+    "id": 48,
+    "score": 3,
+    "emotion": "neutral",
+    "note": "Feeling good today",
+    "sleep_hours": 6.1,
+    "exercise": false,
+    "stress_level": 2,
+    "timestamp": "2026-01-22T15:05:33.175324"
+  },
+  {
+    "id": 49,
+    "score": 2,
+    "emotion": "joy",
+    "note": "Anxious about tomorrow",
+    "sleep_hours": 4.1,
+    "exercise": false,
+    "stress_level": 3,
+    "timestamp": "2026-01-19T15:05:33.175329"
+  },
+  {
+    "id": 50,
+    "score": 10,
+    "emotion": "anger",
+    "note": "Feeling good today",
+    "sleep_hours": 6.6,
+    "exercise": false,
+    "stress_level": 9,
+    "timestamp": "2026-03-13T15:05:33.175334"
+  },
+  {
+    "id": 51,
+    "score": 8,
+    "emotion": "fear",
+    "note": "Relaxed and calm",
+    "sleep_hours": 7.3,
+    "exercise": true,
+    "stress_level": 10,
+    "timestamp": "2025-11-20T15:05:33.175340"
+  },
+  {
+    "id": 52,
+    "score": 7,
+    "emotion": "anger",
+    "note": "Feeling good today",
+    "sleep_hours": 4.6,
+    "exercise": false,
+    "stress_level": 2,
+    "timestamp": "2026-02-26T15:05:33.175345"
+  },
+  {
+    "id": 53,
+    "score": 10,
+    "emotion": "surprise",
+    "note": "Stressed from work",
+    "sleep_hours": 4.8,
+    "exercise": false,
+    "stress_level": 8,
+    "timestamp": "2026-01-22T15:05:33.175350"
+  },
+  {
+    "id": 54,
+    "score": 6,
+    "emotion": "neutral",
+    "note": "Had a rough day",
+    "sleep_hours": 5.9,
+    "exercise": false,
+    "stress_level": 5,
+    "timestamp": "2025-11-25T15:05:33.175356"
+  },
+  {
+    "id": 55,
+    "score": 2,
+    "emotion": "neutral",
+    "note": "Feeling good today",
+    "sleep_hours": 5.9,
+    "exercise": false,
+    "stress_level": 5,
+    "timestamp": "2025-11-24T15:05:33.175361"
+  },
+  {
+    "id": 56,
+    "score": 8,
+    "emotion": "surprise",
+    "note": "Relaxed and calm",
+    "sleep_hours": 4.2,
+    "exercise": false,
+    "stress_level": 7,
+    "timestamp": "2025-11-13T15:05:33.175366"
+  },
+  {
+    "id": 57,
+    "score": 6,
+    "emotion": "neutral",
+    "note": "Stressed from work",
+    "sleep_hours": 8.3,
+    "exercise": false,
+    "stress_level": 3,
+    "timestamp": "2026-01-12T15:05:33.175371"
+  },
+  {
+    "id": 58,
+    "score": 9,
+    "emotion": "surprise",
+    "note": "Stressed from work",
+    "sleep_hours": 6.5,
+    "exercise": false,
+    "stress_level": 5,
+    "timestamp": "2026-02-07T15:05:33.175376"
+  },
+  {
+    "id": 59,
+    "score": 7,
+    "emotion": "fear",
+    "note": "Stressed from work",
+    "sleep_hours": 8.0,
+    "exercise": true,
+    "stress_level": 1,
+    "timestamp": "2026-01-13T15:05:33.175381"
+  },
+  {
+    "id": 60,
+    "score": 6,
+    "emotion": "disgust",
+    "note": "Relaxed and calm",
+    "sleep_hours": 8.2,
+    "exercise": true,
+    "stress_level": 7,
+    "timestamp": "2026-03-19T15:05:33.175386"
+  },
+  {
+    "id": 61,
+    "score": 4,
+    "emotion": "anger",
+    "note": "Had a rough day",
+    "sleep_hours": 6.4,
+    "exercise": false,
+    "stress_level": 9,
+    "timestamp": "2026-02-04T15:05:33.175391"
+  },
+  {
+    "id": 62,
+    "score": 2,
+    "emotion": "sadness",
+    "note": "Relaxed and calm",
+    "sleep_hours": 6.5,
+    "exercise": true,
+    "stress_level": 1,
+    "timestamp": "2026-03-14T15:05:33.175396"
+  },
+  {
+    "id": 63,
+    "score": 7,
+    "emotion": "disgust",
+    "note": "Relaxed and calm",
+    "sleep_hours": 7.7,
+    "exercise": true,
+    "stress_level": 3,
+    "timestamp": "2026-02-07T15:05:33.175401"
+  },
+  {
+    "id": 64,
+    "score": 4,
+    "emotion": "joy",
+    "note": "Had a rough day",
+    "sleep_hours": 6.2,
+    "exercise": false,
+    "stress_level": 6,
+    "timestamp": "2025-11-11T15:05:33.175406"
+  },
+  {
+    "id": 65,
+    "score": 3,
+    "emotion": "neutral",
+    "note": "Anxious about tomorrow",
+    "sleep_hours": 6.9,
+    "exercise": false,
+    "stress_level": 9,
+    "timestamp": "2026-01-25T15:05:33.175411"
+  },
+  {
+    "id": 66,
+    "score": 5,
+    "emotion": "surprise",
+    "note": "Relaxed and calm",
+    "sleep_hours": 6.2,
+    "exercise": true,
+    "stress_level": 9,
+    "timestamp": "2026-01-14T15:05:33.175416"
+  },
+  {
+    "id": 67,
+    "score": 10,
+    "emotion": "surprise",
+    "note": "Stressed from work",
+    "sleep_hours": 6.9,
+    "exercise": false,
+    "stress_level": 10,
+    "timestamp": "2025-10-26T15:05:33.175421"
+  },
+  {
+    "id": 68,
+    "score": 10,
+    "emotion": "joy",
+    "note": "Had a rough day",
+    "sleep_hours": 7.9,
+    "exercise": true,
+    "stress_level": 2,
+    "timestamp": "2025-10-13T15:05:33.175426"
+  },
+  {
+    "id": 69,
+    "score": 9,
+    "emotion": "anger",
+    "note": "Feeling good today",
+    "sleep_hours": 7.7,
+    "exercise": true,
+    "stress_level": 2,
+    "timestamp": "2026-02-11T15:05:33.175431"
+  },
+  {
+    "id": 70,
+    "score": 7,
+    "emotion": "anger",
+    "note": "Had a rough day",
+    "sleep_hours": 7.1,
+    "exercise": false,
+    "stress_level": 10,
+    "timestamp": "2025-10-31T15:05:33.175436"
+  },
+  {
+    "id": 71,
+    "score": 3,
+    "emotion": "joy",
+    "note": "Relaxed and calm",
+    "sleep_hours": 5.3,
+    "exercise": false,
+    "stress_level": 2,
+    "timestamp": "2025-12-26T15:05:33.175441"
+  },
+  {
+    "id": 72,
+    "score": 8,
+    "emotion": "neutral",
+    "note": "Stressed from work",
+    "sleep_hours": 7.0,
+    "exercise": false,
+    "stress_level": 5,
+    "timestamp": "2025-12-29T15:05:33.175446"
+  },
+  {
+    "id": 73,
+    "score": 10,
+    "emotion": "neutral",
+    "note": "Relaxed and calm",
+    "sleep_hours": 9.0,
+    "exercise": true,
+    "stress_level": 1,
+    "timestamp": "2025-12-18T15:05:33.175451"
+  },
+  {
+    "id": 74,
+    "score": 1,
+    "emotion": "sadness",
+    "note": "Anxious about tomorrow",
+    "sleep_hours": 8.2,
+    "exercise": false,
+    "stress_level": 9,
+    "timestamp": "2025-10-21T15:05:33.175456"
+  },
+  {
+    "id": 75,
+    "score": 3,
+    "emotion": "disgust",
+    "note": "Had a rough day",
+    "sleep_hours": 6.4,
+    "exercise": true,
+    "stress_level": 8,
+    "timestamp": "2025-12-01T15:05:33.175461"
+  },
+  {
+    "id": 76,
+    "score": 8,
+    "emotion": "fear",
+    "note": "Feeling good today",
+    "sleep_hours": 9.0,
+    "exercise": false,
+    "stress_level": 3,
+    "timestamp": "2025-10-06T15:05:33.175466"
+  },
+  {
+    "id": 77,
+    "score": 5,
+    "emotion": "sadness",
+    "note": "Feeling good today",
+    "sleep_hours": 5.3,
+    "exercise": false,
+    "stress_level": 6,
+    "timestamp": "2026-02-10T15:05:33.175472"
+  },
+  {
+    "id": 78,
+    "score": 5,
+    "emotion": "disgust",
+    "note": "Relaxed and calm",
+    "sleep_hours": 7.1,
+    "exercise": false,
+    "stress_level": 8,
+    "timestamp": "2025-10-31T15:05:33.175477"
+  },
+  {
+    "id": 79,
+    "score": 2,
+    "emotion": "neutral",
+    "note": "Anxious about tomorrow",
+    "sleep_hours": 8.3,
+    "exercise": false,
+    "stress_level": 9,
+    "timestamp": "2025-10-03T15:05:33.175482"
+  },
+  {
+    "id": 80,
+    "score": 4,
+    "emotion": "disgust",
+    "note": "Anxious about tomorrow",
+    "sleep_hours": 5.7,
+    "exercise": true,
+    "stress_level": 6,
+    "timestamp": "2026-01-27T15:05:33.175487"
+  },
+  {
+    "id": 81,
+    "score": 1,
+    "emotion": "fear",
+    "note": "Feeling good today",
+    "sleep_hours": 4.3,
+    "exercise": false,
+    "stress_level": 8,
+    "timestamp": "2026-01-02T15:05:33.175492"
+  },
+  {
+    "id": 82,
+    "score": 2,
+    "emotion": "anger",
+    "note": "Relaxed and calm",
+    "sleep_hours": 4.5,
+    "exercise": true,
+    "stress_level": 2,
+    "timestamp": "2026-01-29T15:05:33.175498"
+  },
+  {
+    "id": 83,
+    "score": 3,
+    "emotion": "disgust",
+    "note": "Feeling good today",
+    "sleep_hours": 7.7,
+    "exercise": false,
+    "stress_level": 1,
+    "timestamp": "2026-01-28T15:05:33.175506"
+  },
+  {
+    "id": 84,
+    "score": 10,
+    "emotion": "anger",
+    "note": "Feeling good today",
+    "sleep_hours": 6.9,
+    "exercise": false,
+    "stress_level": 5,
+    "timestamp": "2026-02-18T15:05:33.175511"
+  },
+  {
+    "id": 85,
+    "score": 6,
+    "emotion": "joy",
+    "note": "Anxious about tomorrow",
+    "sleep_hours": 4.2,
+    "exercise": true,
+    "stress_level": 7,
+    "timestamp": "2026-02-28T15:05:33.175517"
+  },
+  {
+    "id": 86,
+    "score": 6,
+    "emotion": "anger",
+    "note": "Anxious about tomorrow",
+    "sleep_hours": 6.4,
+    "exercise": false,
+    "stress_level": 8,
+    "timestamp": "2025-12-14T15:05:33.175522"
+  },
+  {
+    "id": 87,
+    "score": 9,
+    "emotion": "disgust",
+    "note": "Feeling good today",
+    "sleep_hours": 4.5,
+    "exercise": true,
+    "stress_level": 9,
+    "timestamp": "2026-01-08T15:05:33.175527"
+  },
+  {
+    "id": 88,
+    "score": 5,
+    "emotion": "surprise",
+    "note": "Stressed from work",
+    "sleep_hours": 5.3,
+    "exercise": true,
+    "stress_level": 9,
+    "timestamp": "2025-11-04T15:05:33.175532"
+  },
+  {
+    "id": 89,
+    "score": 8,
+    "emotion": "fear",
+    "note": "Feeling good today",
+    "sleep_hours": 6.4,
+    "exercise": true,
+    "stress_level": 8,
+    "timestamp": "2026-02-22T15:05:33.175537"
+  },
+  {
+    "id": 90,
+    "score": 6,
+    "emotion": "anger",
+    "note": "Stressed from work",
+    "sleep_hours": 5.0,
+    "exercise": false,
+    "stress_level": 1,
+    "timestamp": "2026-02-12T15:05:33.175542"
+  },
+  {
+    "id": 91,
+    "score": 5,
+    "emotion": "neutral",
+    "note": "Relaxed and calm",
+    "sleep_hours": 4.8,
+    "exercise": true,
+    "stress_level": 2,
+    "timestamp": "2026-01-26T15:05:33.175553"
+  },
+  {
+    "id": 92,
+    "score": 8,
+    "emotion": "anger",
+    "note": "Relaxed and calm",
+    "sleep_hours": 6.9,
+    "exercise": true,
+    "stress_level": 2,
+    "timestamp": "2026-02-20T15:05:33.175558"
+  },
+  {
+    "id": 93,
+    "score": 5,
+    "emotion": "joy",
+    "note": "Feeling good today",
+    "sleep_hours": 4.3,
+    "exercise": true,
+    "stress_level": 3,
+    "timestamp": "2025-12-12T15:05:33.175563"
+  },
+  {
+    "id": 94,
+    "score": 7,
+    "emotion": "anger",
+    "note": "Had a rough day",
+    "sleep_hours": 6.8,
+    "exercise": false,
+    "stress_level": 8,
+    "timestamp": "2026-02-17T15:05:33.175568"
+  },
+  {
+    "id": 95,
+    "score": 7,
+    "emotion": "anger",
+    "note": "Had a rough day",
+    "sleep_hours": 4.0,
+    "exercise": false,
+    "stress_level": 6,
+    "timestamp": "2025-10-20T15:05:33.175574"
+  },
+  {
+    "id": 96,
+    "score": 2,
+    "emotion": "sadness",
+    "note": "Stressed from work",
+    "sleep_hours": 6.8,
+    "exercise": true,
+    "stress_level": 3,
+    "timestamp": "2025-09-28T15:05:33.175579"
+  },
+  {
+    "id": 97,
+    "score": 6,
+    "emotion": "fear",
+    "note": "Relaxed and calm",
+    "sleep_hours": 7.7,
+    "exercise": true,
+    "stress_level": 7,
+    "timestamp": "2026-03-10T15:05:33.175584"
+  },
+  {
+    "id": 98,
+    "score": 3,
+    "emotion": "surprise",
+    "note": "Had a rough day",
+    "sleep_hours": 7.9,
+    "exercise": false,
+    "stress_level": 9,
+    "timestamp": "2025-10-23T15:05:33.175589"
+  },
+  {
+    "id": 99,
+    "score": 3,
+    "emotion": "surprise",
+    "note": "Stressed from work",
+    "sleep_hours": 5.3,
+    "exercise": true,
+    "stress_level": 1,
+    "timestamp": "2026-01-07T15:05:33.175594"
+  },
+  {
+    "id": 100,
+    "score": 3,
+    "emotion": "joy",
+    "note": "Had a rough day",
+    "sleep_hours": 6.9,
+    "exercise": false,
+    "stress_level": 8,
+    "timestamp": "2026-01-06T15:05:33.175599"
+  }
+]

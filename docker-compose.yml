@@ -1,0 +1,103 @@
+version: '3.9'
+
+services:
+  # ── MongoDB Local ──────────────────────────────────────────────────────────
+  mongodb:
+    image: mongo:7.0
+    container_name: mindguard_mongodb
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongodb_data:/data/db
+      - ./scripts/mongo-init.js:/docker-entrypoint-initdb.d/init.js:ro
+    environment:
+      MONGO_INITDB_DATABASE: mindguard
+    networks:
+      - mindguard_net
+    healthcheck:
+      test: ["CMD","mongosh","--eval","db.runCommand({ping:1})"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # ── Backend API ────────────────────────────────────────────────────────────
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: mindguard_backend
+    restart: unless-stopped
+    ports:
+      - "5000:5000"
+    environment:
+      NODE_ENV: production
+      PORT: 5000
+      MONGO_URI_LOCAL: mongodb://mongodb:27017/mindguard
+      JWT_SECRET: ${JWT_SECRET:-mindguard_jwt_secret_change_in_prod}
+      JWT_EXPIRES_IN: 7d
+      AI_ENGINE_URL: http://ai_engine:5001
+      CORS_ORIGIN: http://localhost:5173
+    depends_on:
+      mongodb:
+        condition: service_healthy
+    networks:
+      - mindguard_net
+    healthcheck:
+      test: ["CMD","curl","-f","http://localhost:5000/api/health"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
+
+  # ── AI Engine ──────────────────────────────────────────────────────────────
+  ai_engine:
+    build:
+      context: ./ai-engine
+      dockerfile: Dockerfile
+    container_name: mindguard_ai
+    restart: unless-stopped
+    ports:
+      - "5001:5001"
+    environment:
+      PORT: 5001
+      FLASK_ENV: production
+      MONGO_URI: mongodb://mongodb:27017/mindguard
+    volumes:
+      - model_cache:/app/model_cache
+    depends_on:
+      - mongodb
+    networks:
+      - mindguard_net
+    # Uncomment for GPU acceleration:
+    # deploy:
+    #   resources:
+    #     reservations:
+    #       devices:
+    #         - driver: nvidia
+    #           count: 1
+    #           capabilities: [gpu]
+
+  # ── Frontend (dev server / Nginx for prod) ──────────────────────────────────
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: mindguard_frontend
+    restart: unless-stopped
+    ports:
+      - "5173:80"
+    depends_on:
+      - backend
+      - ai_engine
+    networks:
+      - mindguard_net
+
+networks:
+  mindguard_net:
+    driver: bridge
+
+volumes:
+  mongodb_data:
+    driver: local
+  model_cache:
+    driver: local
